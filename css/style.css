@@ -1511,11 +1511,11 @@ input#website {display:none;}
    display: table;
    width:100%;
    height:500px;
-   background: url(../img/bg_content.jpg) no-repeat center center; 
+   background: url(../img/bg_content.webp) no-repeat center center; 
    background-size:cover;
 }
 .bg_content.testimonials{
-   background: url(../img/testimonials.jpg) repeat center center; 
+   background: url(../img/testimonials.webp) repeat center center; 
 	  height:470px;
 }
 .bg_content > div{
