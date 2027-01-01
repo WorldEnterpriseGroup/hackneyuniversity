@@ -102,7 +102,6 @@
                 <li><a href="chancellor_message.html">Chancellor&apos;s Message</a></li>
               </ul>
             </li>
-            <li><a href="#" data-toggle="modal" data-target="#login">Login</a></li>
             <li><a href="#search" id="search_bt"><i class="icon-search"></i><span>Search</span></a></li>
           </ul>
         </div>
@@ -216,22 +215,6 @@
 </div>
 <!-- End Main Container -->
 
-<!-- Newsletter Section -->
-<div class="container_gray_line" id="newsletter_container">
-  <div class="container margin_60">
-    <div class="row">
-      <div class="col-md-8 col-md-offset-2 text-center">
-        <h3>Subscribe to our Newsletter for the Latest News</h3>
-        <div id="message-newsletter"></div>
-        <form method="post" action="assets/newsletter.php" name="newsletter" id="newsletter" class="form-inline">
-          <input name="email_newsletter" id="email_newsletter" type="email" value="" placeholder="Your Email" class="form-control">
-          <button id="submit-newsletter" class="button">Subscribe</button>
-        </form>
-      </div>
-    </div>
-  </div>
-</div>
-<!-- End Newsletter -->
 
 <!-- Footer -->
 <footer>
@@ -247,8 +230,6 @@
         <ul>
           <li><a href="about.html">About Us</a></li>
           <li><a href="blog.html">Blog</a></li>
-          <li><a href="login.html">Login</a></li>
-          <li><a href="register.html">Register</a></li>
           <li><a href="terms.html">Terms and Conditions</a></li>
         </ul>
       </div>
@@ -269,7 +250,6 @@
           <li><a href="visit.html">Plan a Visit</a></li>
         </ul>
         <ul id="contacts_footer">
-          <li>Info line - <a href="tel://033284322">+0332 84322456</a></li>
           <li>Email - <a href="mailto:info@hackneyuniversity.org">info@hackneyuniversity.org</a></li>
         </ul>
       </div>
@@ -284,47 +264,7 @@
   </div>
 </div>
 
-<!-- Login Modal -->
-<div class="modal fade" id="login" tabindex="-1" role="dialog" aria-labelledby="myLogin" aria-hidden="true">
-  <div class="modal-dialog">
-    <div class="modal-content modal-popup">
-      <a href="#" class="close-link"><i class="icon_close_alt2"></i></a>
-      <form action="#" class="popup-form" id="myLogin">
-        <input type="text" class="form-control form-white" placeholder="Username">
-        <input type="password" class="form-control form-white" placeholder="Password">
-        <div class="checkbox-holder text-left">
-          <div class="checkbox">
-            <input type="checkbox" value="accept_1" id="check_1" name="check_1" />
-            <label for="check_1"><span>I Agree to the <strong>Terms &amp; Conditions</strong></span></label>
-          </div>
-        </div>
-        <button type="submit" class="btn btn-submit">Submit</button>
-      </form>
-    </div>
-  </div>
-</div>
 
-<!-- Register Modal -->
-<div class="modal fade" id="register" tabindex="-1" role="dialog" aria-labelledby="myRegister" aria-hidden="true">
-  <div class="modal-dialog">
-    <div class="modal-content modal-popup">
-      <a href="#" class="close-link"><i class="icon_close_alt2"></i></a>
-      <form action="#" class="popup-form" id="myRegister">
-        <input type="text" class="form-control form-white" placeholder="Name">
-        <input type="text" class="form-control form-white" placeholder="Last Name">
-        <input type="email" class="form-control form-white" placeholder="Email">
-        <input type="password" class="form-control form-white" placeholder="Password">
-        <div class="checkbox-holder text-left">
-          <div class="checkbox">
-            <input type="checkbox" value="accept_2" id="check_2" name="check_2" />
-            <label for="check_2"><span>I Agree to the <strong>Terms &amp; Conditions</strong></span></label>
-          </div>
-        </div>
-        <button type="submit" class="btn btn-submit">Register</button>
-      </form>
-    </div>
-  </div>
-</div>
     
 <!-- Search Modal -->
 <div id="search">
@@ -340,7 +280,6 @@
 <script src="js/bootstrap.min.js"></script>
 <script src="js/common_scripts_min.js"></script>
 <script src="js/functions.js"></script>
-<script src="assets/validate.js"></script>
 <!-- Include our cost calculator script -->
 <script src="js/cost_calculator.js"></script>
 

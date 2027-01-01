@@ -295,12 +295,7 @@
                               </li>
                           </ul>
                       </li>
-                      <!-- Login & Search -->
-                      <li>
-                          <a href="#" data-toggle="modal" data-target="#login">
-                              <i class="pe-7s-user"></i> Login
-                          </a>
-                      </li>
+                      <!-- Search -->
                       <li>
                           <a href="#search" id="search_bt">
                               <i class="pe-7s-search"></i> <span>Search</span>
@@ -419,39 +414,16 @@
 
         <hr>
 
-        <!-- Schedule Your Visit Form Section -->
+        <!-- Contact line -->
         <div class="row">
           <div class="col-md-8 col-md-offset-2">
             <div class="visit-form">
-              <h2>Schedule Your Campus Visit</h2>
-              <p>Fill out the form below to request a personalized campus tour. One of our friendly representatives will contact you soon to finalize your visit details.</p>
-              <form action="assets/visit_schedule.php" method="post">
-                <div class="form-group">
-                  <label for="visitor_name">Full Name</label>
-                  <input type="text" class="form-control" id="visitor_name" name="visitor_name" placeholder="Your full name" required>
-                </div>
-                <div class="form-group">
-                  <label for="visitor_email">Email Address</label>
-                  <input type="email" class="form-control" id="visitor_email" name="visitor_email" placeholder="you@example.com" required>
-                </div>
-                <div class="form-group">
-                  <label for="phone_number">Phone Number</label>
-                  <input type="tel" class="form-control" id="phone_number" name="phone_number" placeholder="(555) 555-5555">
-                </div>
-                <div class="form-group">
-                  <label for="visit_date">Preferred Visit Date</label>
-                  <input type="date" class="form-control" id="visit_date" name="visit_date" required>
-                </div>
-                <div class="form-group">
-                  <label for="visitor_message">Questions / Requests</label>
-                  <textarea class="form-control" id="visitor_message" name="visitor_message" rows="5" placeholder="Let us know any special arrangements or questions"></textarea>
-                </div>
-                <button type="submit" class="btn btn-primary btn-lg">Submit Your Request</button>
-              </form>
+              <p>Write to us at</p>
+              <p><a class="btn btn-primary btn-lg" href="mailto:info@hackneyuniversity.org">info@hackneyuniversity.org</a></p>
             </div>
           </div>
         </div>
-        <!-- End Schedule Form -->
+        <!-- End contact line -->
 
         <hr>
 
@@ -619,25 +591,6 @@
 
         <hr>
 
-        <!-- Google Map & Directions Section -->
-        <div class="row" id="map-section">
-          <div class="col-md-6">
-            <h2>Find Us On Campus</h2>
-            <div id="googleMap" style="width:100%; height:400px;"></div>
-          </div>
-          <div class="col-md-6">
-            <h2>Get Directions</h2>
-            <form id="directionsForm">
-              <div class="form-group">
-                <label for="start">Enter Your Starting Location</label>
-                <input id="start" type="text" class="form-control" placeholder="Your Address">
-              </div>
-              <button id="submitDirections" class="btn btn-primary btn-lg" type="submit">Calculate Route</button>
-            </form>
-          </div>
-        </div>
-        <hr>
-
         <!-- Campus FAQs Accordion Section -->
         <div class="row" id="campusFAQs">
           <div class="col-md-12">
@@ -693,22 +646,6 @@
       </div><!-- End container margin_60 -->
     </div><!-- End Main Content (container_gray_bg) -->
 
-    <!-- NEWSLETTER SECTION -->
-    <div class="container_gray_line" id="newsletter_container">
-      <div class="container margin_60">
-        <div class="row">
-          <div class="col-md-8 col-md-offset-2 text-center">
-            <h3>Subscribe to our Newsletter for the Latest News</h3>
-            <div id="message-newsletter"></div>
-            <form method="post" action="assets/newsletter.php" name="newsletter" id="newsletter" class="form-inline">
-              <input name="email_newsletter" id="email_newsletter" type="email" placeholder="Your Email" class="form-control">
-              <button id="submit-newsletter" class="button">Subscribe</button>
-            </form>
-          </div>
-        </div>
-      </div>
-    </div>
-    <!-- END NEWSLETTER SECTION -->
 
     <!-- FOOTER -->
     <footer>
@@ -724,8 +661,6 @@
             <ul>
               <li><a href="about.html">About Us</a></li>
               <li><a href="#">Blog</a></li>
-              <li><a href="#" data-toggle="modal" data-target="#login">Login</a></li>
-              <li><a href="register.html">Register</a></li>
               <li><a href="#">Terms and Conditions</a></li>
             </ul>
           </div>
@@ -746,7 +681,6 @@
               <li><a href="visit.html">Plan A Visit</a></li>
             </ul>
             <ul id="contacts_footer">
-              <li>Info line - <a href="tel://033284322">+0332 84322456</a></li>
               <li>Email - <a href="mailto:info@hackneyuniversity.org">info@hackneyuniversity.org</a> / <a href="#">office@hackneyuniversity.org</a></li>
             </ul>
           </div>
@@ -762,48 +696,8 @@
     </div>
     <!-- END Copy -->
 
-    <!-- LOGIN MODAL -->   
-    <div class="modal fade" id="login" tabindex="-1" role="dialog" aria-labelledby="myLogin" aria-hidden="true">
-      <div class="modal-dialog">
-        <div class="modal-content modal-popup">
-          <a href="#" class="close-link"><i class="icon_close_alt2"></i></a>
-          <form action="#" class="popup-form" id="myLogin">
-            <input type="text" class="form-control form-white" placeholder="Username">
-            <input type="text" class="form-control form-white" placeholder="Password">
-            <div class="checkbox-holder text-left">
-              <div class="checkbox">
-                <input type="checkbox" value="accept_1" id="check_1" name="check_1"/>
-                <label for="check_1"><span>I Agree to the <strong>Terms &amp; Conditions</strong></span></label>
-              </div>
-            </div>
-            <button type="submit" class="btn btn-submit">Submit</button>
-          </form>
-        </div>
-      </div>
-    </div>
     <!-- END LOGIN MODAL -->
 
-    <!-- REGISTER MODAL -->   
-    <div class="modal fade" id="register" tabindex="-1" role="dialog" aria-labelledby="myRegister" aria-hidden="true">
-      <div class="modal-dialog">
-        <div class="modal-content modal-popup">
-          <a href="#" class="close-link"><i class="icon_close_alt2"></i></a>
-          <form action="#" class="popup-form" id="myRegister">
-            <input type="text" class="form-control form-white" placeholder="Name">
-            <input type="text" class="form-control form-white" placeholder="Last Name">
-            <input type="email" class="form-control form-white" placeholder="Email">
-            <input type="text" class="form-control form-white" placeholder="Password">
-            <div class="checkbox-holder text-left">
-              <div class="checkbox">
-                <input type="checkbox" value="accept_2" id="check_2" name="check_2"/>
-                <label for="check_2"><span>I Agree to the <strong>Terms &amp; Conditions</strong></span></label>
-              </div>
-            </div>
-            <button type="submit" class="btn btn-submit">Register</button>
-          </form>
-        </div>
-      </div>
-    </div>
     <!-- END REGISTER MODAL -->
 
     <!-- SEARCH MODAL -->   
@@ -820,51 +714,12 @@
     <script src="js/jquery-1.11.2.min.js"></script>
     <script src="js/common_scripts_min.js"></script>
     <script src="js/functions.js"></script>
-    <script src="assets/validate.js"></script>
     <!-- Initialize Magnific Popup for Image Gallery & Video Tour -->
     <script>
       $(document).ready(function(){
         $('.magnific-popup').magnificPopup({type:'image'});
         $('.video_pop').magnificPopup({type:'iframe'});
       });
-    </script>
-    
-    <!-- Google Maps API (replace YOUR_API_KEY with your actual API key) -->
-    <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCb5pTXGM-NCKKxWD7W-16oGz-7d7qyOwQ&callback=initMap"></script>
-    <script>
-      function initMap() {
-        // Center the map at Hackney University (example coordinates)
-        var campus = {lat: 40.7128, lng: -74.0060};
-        var map = new google.maps.Map(document.getElementById('googleMap'), {
-          zoom: 14,
-          center: campus
-        });
-        var directionsService = new google.maps.DirectionsService;
-        var directionsDisplay = new google.maps.DirectionsRenderer;
-        directionsDisplay.setMap(map);
-
-        // Submit directions form on button click
-        document.getElementById('directionsForm').addEventListener('submit', function(e) {
-          e.preventDefault();
-          calculateAndDisplayRoute(directionsService, directionsDisplay);
-        });
-      }
-
-      function calculateAndDisplayRoute(directionsService, directionsDisplay) {
-        var start = document.getElementById('start').value;
-        var campus = {lat: 40.7128, lng: -74.0060};
-        directionsService.route({
-          origin: start,
-          destination: campus,
-          travelMode: 'DRIVING'
-        }, function(response, status) {
-          if (status === 'OK') {
-            directionsDisplay.setDirections(response);
-          } else {
-            window.alert('Directions request failed due to ' + status);
-          }
-        });
-      }
     </script>
 
   </body>

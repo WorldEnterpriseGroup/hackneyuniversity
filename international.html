@@ -295,12 +295,7 @@
                               </li>
                           </ul>
                       </li>
-                      <!-- Login & Search -->
-                      <li>
-                          <a href="#" data-toggle="modal" data-target="#login">
-                              <i class="pe-7s-user"></i> Login
-                          </a>
-                      </li>
+                      <!-- Search -->
                       <li>
                           <a href="#search" id="search_bt">
                               <i class="pe-7s-search"></i> <span>Search</span>
@@ -605,33 +600,8 @@
   <div class="row">
     <div class="col-md-12">
       <h3>Have Questions? Get in Touch</h3>
-      <form id="international_contact" method="POST" action="assets/contact_international.php">
-        <div class="row">
-          <div class="col-md-4">
-             <div class="form-group">
-               <label>Name</label>
-               <input type="text" class="form-control styled required" id="name_contact" name="name_contact" placeholder="Your Name">
-             </div>
-          </div>
-          <div class="col-md-4">
-             <div class="form-group">
-               <label>Email</label>
-               <input type="email" class="form-control styled required" id="email_contact" name="email_contact" placeholder="youremail@domain.com">
-             </div>
-          </div>
-          <div class="col-md-4">
-             <div class="form-group">
-               <label>Phone</label>
-               <input type="text" class="form-control styled" id="phone_contact" name="phone_contact" placeholder="+0043 XXX XXXXX">
-             </div>
-          </div>
-        </div>
-        <div class="form-group">
-           <label>Message</label>
-           <textarea class="form-control styled required" id="message_contact" name="message_contact" rows="4" placeholder="Your Message"></textarea>
-        </div>
-        <button type="submit" class="button" id="submit-contact">Send Message</button>
-      </form>
+      <p>Write to us at</p>
+      <p><a class="btn btn-primary btn-lg" href="mailto:info@hackneyuniversity.org">info@hackneyuniversity.org</a></p>
     </div>
   </div>
 
@@ -669,8 +639,6 @@
         <ul>
           <li><a href="#">About Us</a></li>
           <li><a href="#">Blog</a></li>
-          <li><a href="#">Login</a></li>
-          <li><a href="#">Register</a></li>
           <li><a href="#">Terms &amp; Conditions</a></li>
         </ul>
       </div>
@@ -691,7 +659,6 @@
           <li><a href="#">Plan a Visit</a></li>
         </ul>
         <ul id="contacts_footer">
-          <li>Info line - <a href="tel://033284322">+0332 84322456</a></li>
           <li>Email - <a href="mailto:info@hackneyuniversity.org">info@hackneyuniversity.org</a></li>
         </ul>
       </div>
@@ -705,14 +672,10 @@
   </div>
 </div><!-- End copy -->
 
-<!-- Login, Register and Search modals here (omitted for brevity) -->
-
 <!-- Common scripts -->
 <script src="js/jquery-1.11.2.min.js"></script>
 <script src="js/common_scripts_min.js"></script>
 <script src="js/functions.js"></script>
-<script src="assets/validate.js"></script>
-<script src="js/jquery.validate.js"></script>
 <!-- New translator JS -->
 <script src="js/translate.js"></script>
 <!-- Initialize any additional scripts (for carousel, accordions, etc. are automatically handled by Bootstrap) -->
