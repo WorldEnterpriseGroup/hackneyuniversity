@@ -295,12 +295,7 @@
                                 </li>
                             </ul>
                         </li>
-                        <!-- Login & Search -->
-                        <li>
-                            <a href="#" data-toggle="modal" data-target="#login">
-                                <i class="pe-7s-user"></i> Login
-                            </a>
-                        </li>
+                        <!-- Search -->
                         <li>
                             <a href="#search" id="search_bt">
                                 <i class="pe-7s-search"></i> <span>Search</span>
@@ -338,221 +333,11 @@
 
                 <div class="col-md-9">
                     <div class="box_style_1">
-                        <!-- message container for responses -->
-                        <div id="message-apply"></div>
-
-                        <form action="apply_online.php" id="apply_online" method="POST">
-                            <div class="indent_title_in">
-                                <i class="pe-7s-user"></i>
-                                <h3>Personal Details</h3>
-                                <p>Please provide your personal information to begin your journey toward academic distinction at Hackney University.</p>
-                            </div>
-                            <div class="wrapper_indent">
-                                <div class="row">
-                                    <div class="col-md-6">
-                                        <div class="form-group">
-                                            <label>First name</label>
-                                            <input type="text" class="form-control styled required" id="name_apply" name="name_apply" placeholder="First name">
-                                        </div>
-                                    </div>
-                                    <div class="col-md-6">
-                                        <div class="form-group">
-                                            <label>Last name</label>
-                                            <input type="text" class="form-control styled required" id="lastname_apply" name="lastname_apply" placeholder="Last name">
-                                        </div>
-                                    </div>
-                                </div><!-- End row -->
-                                <div class="row">
-                                    <div class="col-md-6">
-                                        <div class="form-group">
-                                            <label>Email</label>
-                                            <input type="email" class="form-control styled required" id="email_apply" name="email_apply" placeholder="youremail@domain.com">
-                                        </div>
-                                    </div>
-                                    <div class="col-md-6">
-                                        <div class="form-group">
-                                            <label>Phone number</label>
-                                            <input type="text" class="form-control styled required" id="phone_apply" name="phone_apply" placeholder="+0043 XXX XXXXX">
-                                        </div>
-                                    </div>
-                                </div><!-- End row -->
-                                <div class="row">
-                                    <div class="col-md-6">
-                                        <div class="form-group">
-                                            <label>Date of birth</label>
-                                            <input type="text" class="form-control styled required" id="birth_apply" name="birth_apply" placeholder="dd/mm/yyyy">
-                                        </div>
-                                    </div>
-                                    <div class="col-md-6">
-                                        <div class="form-group">
-                                            <label>Gender</label><br>
-                                            <div class="radio_inline">
-                                                <input type="radio" name="gender_apply" id="gender_apply_male" class="required" value="Male">
-                                                <label style="margin-right:20px;" for="gender_apply_male">Male</label>
-                                                <input type="radio" name="gender_apply" id="gender_apply_female" class="required" value="Female">
-                                                <label for="gender_apply_female">Female</label>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div><!-- End row -->
-                            </div>
-                            <hr class="styled_2">
-                            <div class="indent_title_in">
-                                <i class="pe-7s-map-marker"></i>
-                                <h3>Address</h3>
-                                <p>Kindly share your current address so that we can keep you informed of exclusive opportunities and upcoming campus events.</p>
-                            </div>
-                            <div class="wrapper_indent">
-                                <div class="row">
-                                    <div class="col-md-6">
-                                        <div class="form-group">
-                                            <label>Address line</label>
-                                            <input type="text" class="form-control styled required" id="address_apply" name="address_apply" placeholder="Your full address">
-                                        </div>
-                                    </div>
-                                    <div class="col-md-6">
-                                        <div class="form-group">
-                                            <label>City</label>
-                                            <input type="text" class="form-control styled required" id="town_apply" name="town_apply" placeholder="Town">
-                                        </div>
-                                    </div>
-                                </div><!-- End row -->
-                                <div class="row">
-                                    <div class="col-md-6">
-                                        <label>Country</label>
-                                        <div class="styled-select">
-                                            <select class="form-control required" name="country_apply" id="country_apply">
-                                                <option value="" selected>Select your country</option>
-                                                <option value="Europe">Europe</option>
-                                                <option value="Asia">Asia</option>
-                                                <option value="North America">North America</option>
-                                                <option value="South America">South America</option>
-                                            </select>
-                                        </div>
-                                    </div>
-                                    <div class="col-md-3">
-                                        <div class="form-group">
-                                            <label>Postal Code</label>
-                                            <input type="text" class="form-control styled required" id="postal_code_apply" name="postal_code_apply" placeholder="001238">
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <hr class="styled_2">
-                            <div class="indent_title_in">
-                                <i class="pe-7s-study"></i>
-                                <h3>Course Preferences</h3>
-                                <p>Please select your desired degree level and program. Then choose the term you’d like to start.</p>
-                            </div>
-                            <div class="wrapper_indent">
-                               <!-- Degree Program dropdown
-                                     (You can later bind this dynamically via the apply.js logic as needed.) -->
-                                <div class="row">
-                                    <div class="row">
-                                        <div class="col-md-6">
-                                            <div class="form-group">
-                                                <label>Academic Level</label>
-                                                <select class="form-control required" id="academic_level" name="academic_level">
-                                                    <option value="" selected>Select Academic Level</option>
-                                                    <option value="Undergraduate">Undergraduate</option>
-                                                    <option value="Graduate">Graduate</option>
-                                                    <option value="Doctorate">Doctorate</option>
-                                                    <option value="Non-Degree">Non-Degree</option>
-                                                </select>
-                                            </div>
-                                        </div>
-                                        <div class="col-md-6">
-                                            <div class="form-group">
-                                                <label>Preferred Field of Study</label>
-                                                <select class="form-control required" id="study_field" name="study_field">
-                                                    <option value="" selected>Select a Field</option>
-                                                    <option value="Computer Science">Computer Science</option>
-                                                    <option value="Hospitality &amp; Tourism">Hospitality &amp; Tourism</option>
-                                                    <option value="Human Resources">Human Resources</option>
-                                                    <option value="Education">Education</option>
-                                                    <option value="Business Management">Business Management</option>
-                                                </select>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-md-6">
-                                        <div class="form-group">
-                                            <label>Intended Start Term</label>
-                                            <select class="form-control required" id="start_term" name="start_term">
-                                                <option value="" selected>Select term</option>
-                                                <option value="Fall">Fall</option>
-                                                <option value="Spring">Spring</option>
-                                                <option value="Summer">Summer</option>
-                                            </select>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <hr class="styled_2">
-                            <div class="indent_title_in">
-                                <i class="pe-7s-note2"></i>
-                                <h3>Additional Information</h3>
-                                <p>Please provide a brief personal statement and let us know how you found out about Hackney University.</p>
-                            </div>
-                            <div class="wrapper_indent">
-                                <div class="row">
-                                    <div class="col-md-12">
-                                        <div class="form-group">
-                                            <label>Personal Statement</label>
-                                            <textarea class="form-control styled required" id="personal_statement" name="personal_statement" rows="5" placeholder="Tell us about your academic goals..."></textarea>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="row">
-                                    <div class="col-md-6">
-                                        <label>Referral Source</label>
-                                        <div class="styled-select">
-                                            <select class="form-control required" name="referral_source" id="referral_source">
-                                                <option value="" selected>How did you hear about us?</option>
-                                                <option value="Social Media">Social Media</option>
-                                                <option value="Friend or Family">Friend or Family</option>
-                                                <option value="Advertisement">Advertisement</option>
-                                                <option value="Other">Other</option>
-                                            </select>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <hr class="styled_2">
-                            <div class="wrapper_indent">
-                                <div class="form-group">
-                                    <input type="checkbox" name="policy_terms" id="policy_terms" class="required" value="Yes">
-                                    <label>I accept <a href="#0">terms and conditions</a> and the general policy.</label>
-                                </div>
-                                <p>
-                                    <button type="submit" id="submit-apply" class="button">Submit</button>
-                                </p>
-                            </div>
-                        </form>
+                        <p>Write to us at</p>
+                        <p><a class="btn btn-primary btn-lg" href="mailto:info@hackneyuniversity.org">info@hackneyuniversity.org</a></p>
                     </div>
                 </div>
                 <div class="col-md-3">
-                    <h4><strong>How to Apply</strong></h4>
-                    <p>Our refined application process is designed to honor your academic journey. Follow the guidelines below to join our esteemed community of scholars.</p>
-
-                    <div class="box_side">
-                        <h5>By Phone</h5>
-                        <i class="icon-phone"></i>
-                        <p>+0043 848293 43<br>
-                        <small>Monday to Friday, 9:00 AM – 6:00 PM</small></p>
-                    </div>
-
-                    <div class="box_side">
-                        <h5>By Postal Mail</h5>
-                        <i class="icon_pencil-edit"></i>
-                        <p>
-                            <a href="#0"><strong>Download the official application form</strong></a>, complete it and send it to the address below:<br><br>
-                            <em>4 West 31st Street<br>
-                            New York, NY 10001<br>
-                            United States</em>
-                        </p>
-                    </div>
-                    <hr class="styled">
                     <div class="box_side">
                         <h4>Plan a Visit</h4>
                         <i class="icon_pencil-edit"></i>
@@ -611,20 +396,6 @@
         </div><!-- End row -->
     </div><!-- End container -->
 
-    <div class="container_gray_line" id="newsletter_container">
-        <div class="container margin_60">
-            <div class="row">
-                <div class="col-md-8 col-md-offset-2 text-center">
-                    <h3>Subscribe to the Latest News from Hackney University</h3>
-                    <div id="message-newsletter"></div>
-                    <form method="post" action="assets/newsletter.php" name="newsletter" id="newsletter" class="form-inline">
-                        <input name="email_newsletter" id="email_newsletter" type="email" value="" placeholder="Your Email" class="form-control">
-                        <button id="submit-newsletter" class="button">Subscribe</button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </div><!-- End newsletter_container -->
 
     <footer>
         <div class="container">
@@ -639,8 +410,6 @@
                     <ul>
                         <li><a href="#">About Us</a></li>
                         <li><a href="#">Blog</a></li>
-                        <li><a href="#">Login</a></li>
-                        <li><a href="#">Register</a></li>
                         <li><a href="#">Terms and Conditions</a></li>
                     </ul>
                 </div>
@@ -661,7 +430,6 @@
                         <li><a href="#">Plan a Visit</a></li>
                     </ul>
                     <ul id="contacts_footer">
-                        <li>Info line - <a href="tel://033284322">+0332 84322456</a></li>
                         <li>Email - <a href="mailto:info@hackneyuniversity.org">info@hackneyuniversity.org</a> / <a href="mailto:office@hackneyuniversity.org">office@hackneyuniversity.org</a></li>
                     </ul>
                 </div>
@@ -674,47 +442,7 @@
         </div>
     </div><!-- End copy -->
 
-<!-- Login modal -->
-<div class="modal fade" id="login" tabindex="-1" role="dialog" aria-labelledby="myLogin" aria-hidden="true">
-		<div class="modal-dialog">
-			<div class="modal-content modal-popup">
-				<a href="#" class="close-link"><i class="icon_close_alt2"></i></a>
-				<form action="#" class="popup-form" id="myLogin">
-					<input type="text" class="form-control form-white" placeholder="Username">
-					<input type="text" class="form-control form-white" placeholder="Password">
-					<div class="checkbox-holder text-left">
-						<div class="checkbox">
-							<input type="checkbox" value="accept_1" id="check_1" name="check_1" />
-							<label for="check_1"><span>I Agree to the <strong>Terms &amp; Conditions</strong></span></label>
-						</div>
-					</div>
-					<button type="submit" class="btn btn-submit">Submit</button>
-				</form>
-			</div>
-		</div>
-	</div>
     
-<!-- Register modal -->
-<div class="modal fade" id="register" tabindex="-1" role="dialog" aria-labelledby="myRegister" aria-hidden="true">
-		<div class="modal-dialog">
-			<div class="modal-content modal-popup">
-				<a href="#" class="close-link"><i class="icon_close_alt2"></i></a>
-				<form action="#" class="popup-form" id="myRegister">
-					<input type="text" class="form-control form-white" placeholder="Name">
-					<input type="text" class="form-control form-white" placeholder="Last Name">
-                    <input type="email" class="form-control form-white" placeholder="Email">
-                    <input type="text" class="form-control form-white" placeholder="Password">
-					<div class="checkbox-holder text-left">
-						<div class="checkbox">
-							<input type="checkbox" value="accept_2" id="check_2" name="check_2" />
-							<label for="check_2"><span>I Agree to the <strong>Terms &amp; Conditions</strong></span></label>
-						</div>
-					</div>
-					<button type="submit" class="btn btn-submit">Register</button>
-				</form>
-			</div>
-		</div>
-	</div>
 
 <!-- Search modal -->
 <div id="search">
@@ -729,10 +457,6 @@
 <script src="js/jquery-1.11.2.min.js"></script>
 <script src="js/common_scripts_min.js"></script>
 <script src="js/functions.js"></script>
-<script src="assets/validate.js"></script>
-<script src="js/jquery.validate.js"></script>
 
-<!-- New script for apply form logic -->
-<script src="js/apply.js"></script>
 </body>
 </html>

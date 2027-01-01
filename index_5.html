@@ -290,12 +290,7 @@
                                 </li>
                             </ul>
                         </li>
-                        <!-- Login & Search -->
-                        <li>
-                            <a href="#" data-toggle="modal" data-target="#login">
-                                <i class="pe-7s-user"></i> Login
-                            </a>
-                        </li>
+                        <!-- Search -->
                         <li>
                             <a href="#search" id="search_bt">
                                 <i class="pe-7s-search"></i> <span>Search</span>
@@ -314,50 +309,8 @@
             <p>Ex saepe accusata duo, vel ne summo option delenit.</p>
             <div class="container">
             <div class="sub_header_contact_home_wrapper">
-            <div id="message-contact-home"></div>
-			<form method="post" action="assets/contact_home.php" id="contactform_home">
-				<div class="row">
-					<div class="col-md-12">
-						<div class="form-group">
-							<input type="text" class="form-control form-white" id="name_contact_home" name="name_contact_home" placeholder="Name and Last name">
-						</div>
-					</div>
-				</div>
-				<div class="row">
-					<div class="col-md-6 col-sm-6">
-						<div class="form-group">
-							<input type="email" id="email_contact_home" name="email_contact_home" class="form-control form-white" placeholder="Email">
-						</div>
-					</div>
-					<div class="col-md-6 col-sm-6">
-						<div class="form-group">
-							<input type="text" id="phone_contact_home" name="phone_contact_home" class="form-control form-white" placeholder="Phone number">
-						</div>
-					</div>
-				</div>
-                <div class="row">
-					<div class="col-md-12">
-						<div class="form-group">
-							<div class="styled-select-contact-home">
-								<select class="form-control" name="course_home" id="course_home">
-									<option value="" selected>Preferred course</option>
-									<option value="Biology">Biology</option>
-									<option value="Litterature">Litterature</option>
-									<option value="Graduate courses">Graduate courses</option>
-									<option value="Undergraduate courses">Undergraduate courses</option>
-								</select>
-							</div>
-					</div>
-				</div>
-                </div>
-                <div class="row">
-                <div class="col-md-12">
-						<div class="form-group text-center">
-							<input type="submit" value="Submit" class="button" id="submit-contact-home">
-					</div>
-				</div>
-                </div>
-                </form>
+            <p>Write to us at</p>
+            <p><a class="btn btn-primary btn-lg" href="mailto:info@hackneyuniversity.org">info@hackneyuniversity.org</a></p>
                 </div>
                 </div>
             </div>
@@ -677,20 +630,6 @@
             </div>
         </div><!-- End bg_content -->
         
-        <div class="container_gray_bg" id="newsletter_container">
-        <div class="container margin_60">
-            <div class="row">
-                <div class="col-md-8 col-md-offset-2 text-center">
-                    <h3>Subscribe to our Newsletter for latest news.</h3>
-                    <div id="message-newsletter"></div>
-                    <form method="post" action="assets/newsletter.php" name="newsletter" id="newsletter" class="form-inline">
-                        <input name="email_newsletter" id="email_newsletter" type="email" value="" placeholder="Your Email" class="form-control">
-                        <button id="submit-newsletter" class="button"> Subscribe</button>
-                    </form>
-                </div>
-            </div>
-        </div>
-        </div><!-- End newsletter_container -->
 
         <footer>
         <div class="container">
@@ -705,8 +644,6 @@
                     <ul>
                         <li><a href="#">About us</a></li>
                         <li><a href="#">Blog</a></li>
-                        <li><a href="#">Login</a></li>
-                        <li><a href="#">Register</a></li>
                         <li><a href="#">Terms and condition</a></li>
                     </ul>
                 </div>
@@ -727,7 +664,6 @@
                         <li><a href="#">Plan a visit</a></li>
                     </ul>
                     <ul id="contacts_footer">
-                        <li>Info line - <a href="tel://033284322">+0332 84322456</a></li>
                         <li>Email - <a href="#">info@hackneyuniversity.org</a> / <a href="#">office@hackneyuniversity.org</a></li>
                     </ul>
                 </div>
@@ -740,47 +676,7 @@
             </div>
         </div><!-- End copy -->
 	
- <!-- Login modal -->   
-<div class="modal fade" id="login" tabindex="-1" role="dialog" aria-labelledby="myLogin" aria-hidden="true">
-		<div class="modal-dialog">
-			<div class="modal-content modal-popup">
-				<a href="#" class="close-link"><i class="icon_close_alt2"></i></a>
-				<form action="#" class="popup-form" id="myLogin">
-					<input type="text" class="form-control form-white" placeholder="Username">
-					<input type="text" class="form-control form-white" placeholder="Password">
-					<div class="checkbox-holder text-left">
-						<div class="checkbox">
-							<input type="checkbox" value="accept_1" id="check_1" name="check_1" />
-							<label for="check_1"><span>I Agree to the <strong>Terms &amp; Conditions</strong></span></label>
-						</div>
-					</div>
-					<button type="submit" class="btn btn-submit">Submit</button>
-				</form>
-			</div>
-		</div>
-	</div>  
     
-<!-- Register modal -->   
-<div class="modal fade" id="register" tabindex="-1" role="dialog" aria-labelledby="myRegister" aria-hidden="true">
-		<div class="modal-dialog">
-			<div class="modal-content modal-popup">
-				<a href="#" class="close-link"><i class="icon_close_alt2"></i></a>
-				<form action="#" class="popup-form" id="myRegister">
-					<input type="text" class="form-control form-white" placeholder="Name">
-					<input type="text" class="form-control form-white" placeholder="Last Name">
-                    <input type="email" class="form-control form-white" placeholder="Email">
-                    <input type="text" class="form-control form-white" placeholder="Password">
-					<div class="checkbox-holder text-left">
-						<div class="checkbox">
-							<input type="checkbox" value="accept_2" id="check_2" name="check_2" />
-							<label for="check_2"><span>I Agree to the <strong>Terms &amp; Conditions</strong></span></label>
-						</div>
-					</div>
-					<button type="submit" class="btn btn-submit">Register</button>
-				</form>
-			</div>
-		</div>
-	</div>
     
   <!-- Search modal -->   
  <div id="search">
@@ -795,7 +691,6 @@
 <script src="js/jquery-1.11.2.min.js"></script>
 <script src="js/common_scripts_min.js"></script>
 <script src="js/functions.js"></script>
-<script src="assets/validate.js"></script>
 
 <!-- Specific scripts -->
 <script src="layerslider/js/greensock.js"></script>
